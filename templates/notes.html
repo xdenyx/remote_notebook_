@@ -1,0 +1,35 @@
+<div id="notesSection" class="hidden">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+        <h3>Мої Нотатки</h3>
+        <div>
+            <button class="btn-nav" onclick="showProfile()" style="width: auto;">До Профілю</button>
+            <button class="btn-danger" onclick="logout()" style="width: auto; margin-top: 0;">Вийти</button>
+        </div>
+    </div>
+
+    <div class="filters">
+        <input type="text" id="filterTitle" placeholder="Пошук за назвою..." style="flex: 2;">
+        <input type="date" id="filterDate" style="flex: 1;">
+        <button onclick="loadNotes()">Пошук</button>
+        <button onclick="resetNoteForm()" style="background: #28a745;">+ Нова</button>
+    </div>
+
+    <div class="master-detail-container">
+        <div class="master-list" id="notesList">
+            <p style="text-align:center; color:#999;">Завантаження...</p>
+        </div>
+
+        <div class="detail-view">
+            <h4 id="formTitle" style="margin-top: 0;">Нова нотатка</h4>
+            <input type="hidden" id="noteId">
+
+            <input type="text" id="noteTitleInput" placeholder="Заголовок нотатки (обов'язково)">
+            <textarea id="noteContentInput" style="flex: 1; resize: none;" placeholder="Текст нотатки..."></textarea>
+
+            <div style="margin-top: 10px; display: flex; gap: 10px;">
+                <button onclick="saveNote()">Зберегти</button>
+                <button onclick="deleteNote()" id="btnDelete" class="btn-danger" style="display: none;">Видалити</button>
+            </div>
+        </div>
+    </div>
+</div>

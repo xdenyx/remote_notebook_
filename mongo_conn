@@ -1,0 +1,10 @@
+docker run -d \
+  --name mongo_notebook \
+  -p 27017:27017 \
+  -e MONGO_INITDB_ROOT_USERNAME=admin \
+  -e MONGO_INITDB_ROOT_PASSWORD=1111 \
+  -v mongo_data:/data/db \
+  mongo:latest
+
+
+  docker exec -it mongo_notebook mongosh -u admin -p 1111

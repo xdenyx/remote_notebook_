@@ -1,0 +1,43 @@
+<div id="profileSection" class="hidden">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+        <h3>Мій Профіль</h3>
+        <div>
+            <button class="btn-nav" onclick="showNotes()" style="width: auto;">До Нотаток</button>
+            <button class="btn-danger" onclick="logout()" style="width: auto; margin-top: 0;">Вийти</button>
+        </div>
+    </div>
+
+    <img id="avatarPreview" src="" class="profile-img" alt="Avatar">
+
+    <form id="profileForm">
+        <label>Ім'я</label>
+        <input type="text" name="first_name" id="firstName">
+
+        <label>Прізвище</label>
+        <input type="text" name="last_name" id="lastName">
+
+        <label>Дата народження</label>
+        <input type="date" name="birth_date" id="birthDate">
+
+        <div style="margin-bottom: 15px; display: flex; align-items: center;">
+            <input type="radio" id="sex_male" name="sex" value="male" style="width: auto; margin-right: 5px; margin-bottom: 0;">
+            <label for="sex_male" style="font-weight: normal; margin-right: 15px; margin-top: 0;">Чоловіча</label>
+
+            <input type="radio" id="sex_female" name="sex" value="female" style="width: auto; margin-right: 5px; margin-bottom: 0;">
+            <label for="sex_female" style="font-weight: normal; margin-top: 0;">Жіноча</label>
+        </div>
+
+        <label>Статус</label>
+        <select name="status" id="status">
+            <option value="student">Студент</option>
+            <option value="teacher">Викладач</option>
+            <option value="other">Інше</option>
+        </select>
+
+        <label>Фото профілю</label>
+        <input type="file" name="photo" id="photoInput" accept="image/*">
+
+        <button type="submit" id="saveBtn">Зберегти зміни</button>
+    </form>
+    <p id="profileMsg" style="text-align: center; margin-top: 10px;"></p>
+</div>
